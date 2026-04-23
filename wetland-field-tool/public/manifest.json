@@ -1,0 +1,6 @@
+{
+  "name": "Wetland Tool",
+  "short_name": "WT",
+  "start_url": "/",
+  "display": "standalone"
+}
